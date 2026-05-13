@@ -1,3 +1,4 @@
+#sistema cadastro
 from PyQt5 import uic, QtWidgets
 from reportlab.pdfgen import canvas
 import pymysql, os, sys
@@ -24,7 +25,7 @@ def get_connection():
     
 
 def funcao_cadastrar():
-    """Cadastrar produto"""
+    """Cadastrar produtos"""
     try:
         conn = get_connection()
         if not conn:
