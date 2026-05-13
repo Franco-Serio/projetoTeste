@@ -14,7 +14,7 @@ DB_CONFIG = {
 
 
 def get_connection():
-    """Abre uma conexão usando PyMySQL."""
+    """Abre uma conexão usando PyMySQL para conectar ao BD."""
     try:
         conn = pymysql.connect(**DB_CONFIG)
         return conn
